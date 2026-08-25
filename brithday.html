@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Deepika ❤️</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9a9e,
+            #fad0c4,
+            #fbc2eb
+        );
+}
+
+
+/* =========================================
+   SLIDES
+========================================= */
+
+.slide {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+.slide.active {
+    display: flex;
+
+    animation:
+        slideAppear 0.6s ease;
+}
+
+@keyframes slideAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.card {
+
+    width: 100%;
+
+    max-width: 650px;
+
+    max-height: 91vh;
+
+    overflow-y: auto;
+
+    padding: 35px 25px;
+
+    background:
+        rgba(255,255,255,0.96);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(0,0,0,0.18);
+
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.next-btn {
+
+    border: none;
+
+    padding: 14px 30px;
+
+    margin-top: 22px;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ec4899,
+            #a855f7
+        );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+    box-shadow:
+        0 8px 25px
+        rgba(236,72,153,0.3);
+}
+
+.next-btn:hover {
+
+    transform:
+        translateY(-3px)
+        scale(1.04);
+
+}
+
+
+/* =========================================
+   SLIDE NUMBER
+========================================= */
+
+.slide-number {
+
+    position: fixed;
+
+    right: 18px;
+
+    bottom: 12px;
+
+    font-size: 13px;
+
+    color:
+        rgba(0,0,0,0.4);
+
+}
+
+
+/* =========================================
+   SLIDE 1
+========================================= */
+
+.pandi {
+
+    font-size: 75px;
+
+    display: inline-block;
+
+    animation:
+        pandiBounce 1.2s
+        ease-in-out infinite;
+}
+
+@keyframes pandiBounce {
+
+    0%,100% {
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50% {
+        transform:
+            translateY(-10px)
+            rotate(5deg);
+    }
+
+}
+
+
+/* =========================================
+   SLIDE 2 TEDDY
+========================================= */
+
+.teddy-box {
+
+    position: relative;
+
+    height: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.birthday-teddy {
+
+    font-size: 95px;
+
+    display: inline-block;
+
+    animation:
+        teddyDance 0.8s
+        ease-in-out infinite;
+}
+
+.cake {
+
+    font-size: 58px;
+
+    display: inline-block;
+
+    margin-left: -15px;
+
+    animation:
+        cakeBounce 0.8s
+        ease-in-out infinite;
+}
+
+@keyframes teddyDance {
+
+    0% {
+        transform:
+            rotate(-8deg)
+            translateY(5px);
+    }
+
+    50% {
+        transform:
+            rotate(8deg)
+            translateY(-12px);
+    }
+
+    100% {
+        transform:
+            rotate(-8deg)
+            translateY(5px);
+    }
+
+}
+
+@keyframes cakeBounce {
+
+    0%,100% {
+        transform:
+            translateY(3px);
+    }
+
+    50% {
+        transform:
+            translateY(-12px);
+    }
+
+}
+
+
+/* =========================================
+   SLIDE 3
+========================================= */
+
+.funny-box {
+
+    max-width: 500px;
+
+    margin: auto;
+
+    text-align: left;
+}
+
+.funny-item {
+
+    padding: 15px;
+
+    margin: 10px 0;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1f7,
+            #f8efff
+        );
+}
+
+
+/* =========================================
+   SLIDE 4
+========================================= */
+
+.doctor-icon {
+
+    font-size: 90px;
+
+    animation:
+        doctorFloat 2s
+        ease-in-out infinite;
+}
+
+@keyframes doctorFloat {
+
+    0%,100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-12px);
+    }
+
+}
+
+
+/* =========================================
+   SLIDE 5
+========================================= */
+
+.heart-icon {
+
+    font-size: 85px;
+
+    animation:
+        heartbeat 1.1s
+        ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+
+    0%,100% {
+        transform:
+            scale(1);
+    }
+
+    50% {
+        transform:
+            scale(1.16);
+    }
+
+}
+
+
+/* =========================================
+   SLIDE 6
+========================================= */
+
+.surprise-icon {
+
+    font-size: 80px;
+
+    animation:
+        surpriseBounce 1s
+        ease-in-out infinite;
+}
+
+@keyframes surpriseBounce {
+
+    0%,100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-12px)
+            rotate(5deg);
+    }
+
+}
+
+
+/* =========================================
+   SLIDE 7
+========================================= */
+
+#slide7 {
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff5fa,
+            #fbc2eb,
+            #ff9a9e,
+            #d946ef
+        );
+}
+
+.final-photo {
+
+    width: 230px;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: 18px auto;
+
+    border-radius: 25px;
+
+    border:
+        6px solid white;
+
+    animation:
+        photoReveal 1.5s ease,
+        photoGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes photoReveal {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            scale(0.2)
+            rotate(-15deg);
+    }
+
+    60% {
+
+        opacity: 1;
+
+        transform:
+            scale(1.08)
+            rotate(5deg);
+    }
+
+    100% {
+
+        transform:
+            scale(1)
+            rotate(0);
+    }
+
+}
+
+@keyframes photoGlow {
+
+    from {
+
+        box-shadow:
+            0 0 20px
+            rgba(255,255,255,0.7),
+
+            0 20px 50px
+            rgba(0,0,0,0.25);
+    }
+
+    to {
+
+        box-shadow:
+            0 0 65px
+            rgba(255,105,180,0.9),
+
+            0 20px 50px
+            rgba(0,0,0,0.25);
+    }
+
+}
+
+
+/* =========================================
+   FLYING TEDDIES
+========================================= */
+
+.flying-teddy {
+
+    position: fixed;
+
+    bottom: -80px;
+
+    font-size: 55px;
+
+    z-index: 9998;
+
+    pointer-events: none;
+
+    animation:
+        teddyRise 4s
+        ease-out forwards;
+}
+
+@keyframes teddyRise {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            scale(0.4)
+            rotate(-15deg);
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    65% {
+
+        transform:
+            translateY(-45vh)
+            scale(1)
+            rotate(10deg);
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-100vh)
+            scale(0.8)
+            rotate(-10deg);
+    }
+
+}
+
+
+/* =========================================
+   FLYING HEARTS
+========================================= */
+
+.flying-heart {
+
+    position: fixed;
+
+    bottom: -40px;
+
+    font-size: 28px;
+
+    z-index: 9997;
+
+    pointer-events: none;
+
+    animation:
+        heartRise 4s
+        linear forwards;
+}
+
+@keyframes heartRise {
+
+    from {
+
+        transform:
+            translateY(0)
+            scale(0.7);
+
+        opacity: 1;
+    }
+
+    to {
+
+        transform:
+            translateY(-100vh)
+            scale(1.2);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   FINAL TEXT
+========================================= */
+
+.finalWords {
+
+    animation:
+        finalWordsReveal 2s
+        ease 0.8s both;
+}
+
+@keyframes finalWordsReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:600px) {
+
+    .card {
+
+        padding:
+            28px 18px;
+
+        max-height:
+            89vh;
+    }
+
+    .pandi {
+
+        font-size: 60px;
+    }
+
+    .birthday-teddy {
+
+        font-size: 65px;
+    }
+
+    .cake {
+
+        font-size: 42px;
+    }
+
+    .final-photo {
+
+        width: 190px;
+
+        height: 230px;
+    }
+
+    .next-btn {
+
+        padding:
+            13px 22px;
+
+        font-size:
+            15px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     SLIDE 1
+===================================================== -->
+
+<section
+    class="slide active"
+    id="slide1">
+
+    <div class="card">
+
+        <div class="pandi">
+            🐼
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            HEY DEEPIKA... 👀
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            leading-tight
+            mb-5">
+
+            Will You Be My
+
+            <br>
+
+            Pandi Friend
+
+            <br>
+
+            Forever? 🐼😂❤️
+
+        </h1>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            You've already tolerated
+            my nonsense for this long... 😂
+
+            <br><br>
+
+            So I have a very serious question.
+
+            <br><br>
+
+            <b class="text-purple-600">
+
+                Are you ready to continue
+                this yes? 😂
+
+            </b>
+
+        </p>
+
+
+        <!-- YES / NO -->
+
+        <div
+            class="flex
+            justify-center
+            gap-5
+            flex-wrap
+            mt-5">
+
+            <button
+                onclick="yesFriend()"
+                class="next-btn">
+
+                YES 🐼❤️
+
+            </button>
+
+
+            <button
+                id="noButton"
+                onclick="moveNoButton()"
+                class="next-btn"
+                style="
+                    background:
+                    linear-gradient(
+                        135deg,
+                        #9ca3af,
+                        #6b7280
+                    );
+                ">
+
+                NO 😭
+
+            </button>
+
+        </div>
+
+
+        <p
+            id="noMessage"
+            class="text-pink-500
+            font-bold
+            mt-5"
+            style="display:none;">
+
+            Nice try 😂
+
+            <br>
+                Now click on yes 
+        </p>
+
+    </div>
+
+
+    <div class="slide-number">
+        1 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 2
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide2">
+
+    <div class="card">
+
+        <div class="teddy-box">
+
+            <span class="birthday-teddy">
+                🧸
+            </span>
+
+            <span class="cake">
+                🎂
+            </span>
+
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            BIRTHDAY DELIVERY 🧸
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            mb-5">
+
+            Happy Birthday,
+
+            <br>
+
+            Deepika! 🎉❤️
+
+        </h1>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            Even this little teddy
+            came all the way to celebrate
+            your birthday. 😂
+
+            <br><br>
+
+            And yes...
+
+            <br>
+
+            it brought cake too. 🎂
+
+        </p>
+
+
+        <div
+            class="text-5xl
+            my-5">
+
+            🎈 🎁 🎉
+
+        </div>
+
+
+        <button
+            class="next-btn"
+            onclick="nextSlide()">
+
+            Take The Cake 🎂 →
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        2 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 3
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide3">
+
+    <div class="card">
+
+        <div
+            class="text-6xl
+            mb-4">
+
+            😂🤝
+
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            FRIENDSHIP REPORT
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            mb-5">
+
+            Some Things
+            About You 😂
+
+        </h1>
+
+
+        <div class="funny-box">
+
+            <div class="funny-item">
+
+                <b class="text-pink-600 text-lg">
+
+                    "Emo" ❌
+
+                </b>
+
+                <p class="text-gray-600 mt-1">
+
+                    Your favourite emergency word. 😂
+
+                </p>
+
+            </div>
+
+
+            <div class="funny-item">
+
+                <b class="text-purple-600 text-lg">
+
+                    "Areyyy..." 😂
+
+                </b>
+
+                <p class="text-gray-600 mt-1">
+
+                    Somehow this one word
+                    has unlimited meanings.
+
+                </p>
+
+            </div>
+
+
+            <div class="funny-item">
+
+                <b class="text-yellow-600 text-lg">
+
+                    Curiosity Queen 👑
+
+                </b>
+
+                <p class="text-gray-600 mt-1">
+
+                    If there's something you don't know,
+                    you're going to find out. 😂
+
+                </p>
+
+            </div>
+
+
+            <div class="funny-item">
+
+                <b class="text-red-500 text-lg">
+
+                    Professional Roaster 😌
+
+                </b>
+
+                <p class="text-gray-600 mt-1">
+
+                    Somehow you always find
+                    a way to roast me.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p
+            class="text-gray-500
+            italic
+            mt-5">
+
+            And somehow...
+
+            I still chose this friendship. 😂❤️
+
+        </p>
+
+
+        <button
+            class="next-btn"
+            onclick="nextSlide()">
+
+            Okay Enough Evidence 😂 →
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        3 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 4
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide4">
+
+    <div class="card">
+
+        <div class="doctor-icon">
+            🩺👩‍⚕️
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            FUTURE DOCTOR ALERT
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            mb-5">
+
+            Future Doctor 👩‍⚕️✨
+
+        </h1>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            One day you're going to become
+            a doctor...
+
+            <br><br>
+
+            And honestly...
+
+            <br>
+
+            I'm already concerned. 😂
+
+        </p>
+
+
+        <div
+            class="bg-pink-50
+            rounded-2xl
+            p-5
+            my-6">
+
+            <p
+                class="text-xl
+                font-bold
+                text-pink-600">
+
+                Imagine you treating patients seriously...
+
+            </p>
+
+
+            <p
+                class="text-gray-600
+                mt-3">
+
+                ...while starting every story with:
+
+            </p>
+
+
+            <p
+                class="text-3xl
+                font-bold
+                text-purple-600
+                mt-3">
+
+                "Areyyy..." 😂
+
+            </p>
+
+        </div>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            But seriously...
+
+            <br><br>
+
+            I genuinely hope you become
+            an amazing doctor.
+
+            <br><br>
+
+            Keep chasing that dream. ❤️
+
+        </p>
+
+
+        <button
+            class="next-btn"
+            onclick="nextSlide()">
+
+            Future Doctor, Next → 🩺
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        4 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 5
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide5">
+
+    <div class="card">
+
+        <div class="heart-icon">
+            ❤️
+        </div>
+
+
+        <p
+            class="text-purple-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            OKAY... JOKES ASIDE
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            mb-5">
+
+            One Thing Is True ❤️
+
+        </h1>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            I don't say it all the time...
+
+            <br><br>
+
+            but I'm genuinely glad
+            I got to meet you.
+
+            <br><br>
+
+            We've had random conversations,
+            stupid jokes,
+            arguments,
+            laughs and so many memories.
+
+            <br><br>
+
+            And honestly...
+
+            <br>
+
+            I don't know whether you will accept me as your best Friend
+            but I'm always be your best Friend. ❤️
+
+        </p>
+
+
+        <p
+            class="text-2xl
+            font-bold
+            text-pink-500
+            mt-6">
+
+        </p>
+
+
+        <button
+            class="next-btn"
+            onclick="nextSlide()">
+
+            There's Actually One More →
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        5 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 6
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide6">
+
+    <div class="card">
+
+        <div class="surprise-icon">
+            🫣🎀🎁
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-3">
+
+            WAIT...
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800
+            mb-5">
+
+            Don't Leave Yet 👀
+
+        </h1>
+
+
+        <p
+            class="text-gray-600
+            text-lg
+            leading-relaxed">
+
+            Everything you've seen so far...
+
+            <br><br>
+
+            was just the beginning.
+
+        </p>
+
+
+        <div
+            class="my-7
+            p-6
+            rounded-3xl
+            bg-gradient-to-r
+            from-pink-50
+            to-purple-50">
+
+            <p
+                class="text-2xl
+                font-bold
+                text-purple-600">
+
+                There's one last surprise waiting. ❤️
+
+            </p>
+
+
+            <p
+                class="text-gray-500
+                mt-3">
+
+                Take a breath...
+
+                <br>
+
+                and press the button. 👀
+
+            </p>
+
+        </div>
+
+
+        <div
+            class="text-4xl
+            mb-3">
+
+            🧸 ✨ 🧸
+
+        </div>
+
+
+        <button
+            class="next-btn"
+            onclick="finalReveal()">
+
+            Open It ❤️
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        6 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SLIDE 7
+===================================================== -->
+
+<section
+    class="slide"
+    id="slide7">
+
+    <div class="card">
+
+        <div
+            class="text-5xl
+            mb-2">
+
+            🎉🧸🎂
+
+        </div>
+
+
+        <p
+            class="text-pink-500
+            font-bold
+            tracking-widest
+            text-sm
+            mb-2">
+
+            THIS ONE IS FOR YOU ❤️
+
+        </p>
+
+
+        <h1
+            class="text-4xl
+            sm:text-5xl
+            font-extrabold
+            text-gray-800">
+
+            Happy Birthday,
+
+            <br>
+
+            Deepika ❤️
+
+        </h1>
+
+
+        <!-- FINAL PHOTO -->
+
+        <img
+            src="image.jpeg"
+            alt="Deepika"
+            class="final-photo"
+        >
+
+
+        <div class="finalWords">
+
+            <p
+                class="text-gray-600
+                text-lg
+                leading-relaxed">
+
+                I hope this year gives you
+                a lot of reasons to smile.
+
+                <br><br>
+
+                Keep chasing your dreams,
+                future doctor. 🩺❤️
+
+                <br><br>
+
+                And whenever life gets stressful...
+
+                <br>
+
+                remember that your Friend
+                is always here to roast you. 😂
+
+            </p>
+
+
+            <p
+                class="text-2xl
+                font-bold
+                text-pink-500
+                mt-5">
+
+                Have the happiest birthday ever! 🎂❤️
+
+            </p>
+
+
+            <p
+                class="text-gray-500
+                italic
+                mt-4">
+
+                — From your Friend SNEHITH ❤️
+
+            </p>
+
+        </div>
+
+
+        <button
+            class="next-btn"
+            onclick="celebrateAgain()">
+
+            More Happiness! 🧸🎊
+
+        </button>
+
+    </div>
+
+
+    <div class="slide-number">
+        7 / 7
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =========================================
+   VARIABLES
+========================================= */
+
+let currentSlide = 1;
+
+const totalSlides = 7;
+
+
+
+/* =========================================
+   NEXT SLIDE
+========================================= */
+
+function nextSlide() {
+
+    if (currentSlide >= totalSlides) {
+        return;
+    }
+
+
+    document
+        .getElementById(
+            "slide" + currentSlide
+        )
+        .classList.remove("active");
+
+
+    currentSlide++;
+
+
+    document
+        .getElementById(
+            "slide" + currentSlide
+        )
+        .classList.add("active");
+
+}
+
+
+
+/* =========================================
+   SLIDE 1 — YES
+========================================= */
+
+function yesFriend() {
+
+
+    confetti({
+
+        particleCount: 180,
+
+        spread: 100,
+
+        startVelocity: 45,
+
+        origin: {
+            x: 0.5,
+            y: 0.6
+        }
+
+    });
+
+
+    setTimeout(
+        function() {
+
+            nextSlide();
+
+        },
+        700
+    );
+
+}
+
+
+
+/* =========================================
+   SLIDE 1 — NO BUTTON
+========================================= */
+
+function moveNoButton() {
+
+
+    const button =
+        document.getElementById(
+            "noButton"
+        );
+
+
+    const message =
+        document.getElementById(
+            "noMessage"
+        );
+
+
+    message.style.display =
+        "block";
+
+
+    const maxX =
+        window.innerWidth -
+        button.offsetWidth -
+        20;
+
+
+    const maxY =
+        window.innerHeight -
+        button.offsetHeight -
+        20;
+
+
+    const randomX =
+        Math.max(
+            10,
+            Math.random() * maxX
+        );
+
+
+    const randomY =
+        Math.max(
+            70,
+            Math.random() * maxY
+        );
+
+
+    button.style.position =
+        "fixed";
+
+
+    button.style.left =
+        randomX + "px";
+
+
+    button.style.top =
+        randomY + "px";
+
+}
+
+
+
+/* =========================================
+   FINAL REVEAL
+========================================= */
+
+function finalReveal() {
+
+
+    document
+        .getElementById("slide6")
+        .classList.remove("active");
+
+
+    currentSlide = 7;
+
+
+    document
+        .getElementById("slide7")
+        .classList.add("active");
+
+
+    /* BIG CONFETTI */
+
+    confetti({
+
+        particleCount: 300,
+
+        spread: 120,
+
+        startVelocity: 55,
+
+        origin: {
+            x: 0.5,
+            y: 0.55
+        }
+
+    });
+
+
+    /* LEFT */
+
+    setTimeout(
+        function() {
+
+            confetti({
+
+                particleCount: 150,
+
+                angle: 60,
+
+                spread: 80,
+
+                startVelocity: 45,
+
+                origin: {
+                    x: 0,
+                    y: 0.7
+                }
+
+            });
+
+        },
+        300
+    );
+
+
+    /* RIGHT */
+
+    setTimeout(
+        function() {
+
+            confetti({
+
+                particleCount: 150,
+
+                angle: 120,
+
+                spread: 80,
+
+                startVelocity: 45,
+
+                origin: {
+                    x: 1,
+                    y: 0.7
+                }
+
+            });
+
+        },
+        500
+    );
+
+
+    createTeddies();
+
+
+    setTimeout(
+        function() {
+
+            createHearts();
+
+        },
+        700
+    );
+
+}
+
+
+
+/* =========================================
+   FLYING TEDDIES
+========================================= */
+
+function createTeddies() {
+
+
+    const positions = [
+
+        "5%",
+        "15%",
+        "28%",
+        "70%",
+        "82%",
+        "92%"
+
+    ];
+
+
+    positions.forEach(
+        function(position, index) {
+
+
+            setTimeout(
+                function() {
+
+
+                    const teddy =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    teddy.className =
+                        "flying-teddy";
+
+
+                    teddy.innerHTML =
+                        "🧸";
+
+
+                    teddy.style.left =
+                        position;
+
+
+                    document.body
+                        .appendChild(
+                            teddy
+                        );
+
+
+                    setTimeout(
+                        function() {
+
+                            teddy.remove();
+
+                        },
+                        4000
+                    );
+
+
+                },
+                index * 250
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =========================================
+   FLYING HEARTS
+========================================= */
+
+function createHearts() {
+
+
+    for (
+        let i = 0;
+        i < 25;
+        i++
+    ) {
+
+
+        setTimeout(
+            function() {
+
+
+                const heart =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                heart.className =
+                    "flying-heart";
+
+
+                heart.innerHTML =
+                    Math.random() > 0.5
+                    ? "❤️"
+                    : "💖";
+
+
+                heart.style.left =
+                    Math.random() *
+                    100 +
+                    "vw";
+
+
+                document.body
+                    .appendChild(
+                        heart
+                    );
+
+
+                setTimeout(
+                    function() {
+
+                        heart.remove();
+
+                    },
+                    4000
+                );
+
+
+            },
+            i * 120
+        );
+
+    }
+
+}
+
+
+
+/* =========================================
+   MORE HAPPINESS
+========================================= */
+
+function celebrateAgain() {
+
+
+    confetti({
+
+        particleCount: 350,
+
+        spread: 130,
+
+        startVelocity: 55,
+
+        origin: {
+            x: 0.5,
+            y: 0.6
+        }
+
+    });
+
+
+    setTimeout(
+        function() {
+
+
+            confetti({
+
+                particleCount: 150,
+
+                angle: 60,
+
+                spread: 90,
+
+                origin: {
+                    x: 0,
+                    y: 0.7
+                }
+
+            });
+
+
+            confetti({
+
+                particleCount: 150,
+
+                angle: 120,
+
+                spread: 90,
+
+                origin: {
+                    x: 1,
+                    y: 0.7
+                }
+
+            });
+
+
+        },
+        300
+    );
+
+
+    createTeddies();
+
+    createHearts();
+
+}
+
+</script>
+
+</body>
+
+</html>
